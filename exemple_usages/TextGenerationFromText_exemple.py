@@ -6,6 +6,7 @@ from PyQt6.QtCore import pyqtSignal
 root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.append(root_dir)
 
+from app_instance import q_application
 from TextGenerationFromText import TextGenerationFromText
 
 
@@ -38,7 +39,6 @@ if __name__ == "__main__":
     def sample_processing_function(text):
         return text[::-1]  # Example: reversing text
 
-    app = QApplication(sys.argv)
     window = TextProcessingWindow("Hello", "", sample_processing_function)
     window.show()
-    app.exec()
+    q_application.exec()

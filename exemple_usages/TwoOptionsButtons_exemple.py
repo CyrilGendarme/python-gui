@@ -8,6 +8,7 @@ from PyQt6.QtCore import pyqtSignal
 root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.append(root_dir)
 
+from app_instance import q_application
 from TwoOptionsButtons import TwoOptionsButtons
 
 # from TwoOptionsButtons import TwoOptionsButtons
@@ -37,13 +38,12 @@ class CaptchaWaitWindow(TwoOptionsButtons):
 
 
 def wait_for_captcha():
-    app = QApplication(sys.argv)
     window = CaptchaWaitWindow()
     window.captcha_result_signal.connect(
         lambda result: print(f"Captcha result: {result}")
     )
     window.show()
-    app.exec()
+    q_application.exec()
     return window
 
 
