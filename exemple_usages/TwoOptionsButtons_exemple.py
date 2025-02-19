@@ -20,7 +20,6 @@ class CaptchaWaitWindow(TwoOptionsButtons):
     def __init__(self):
         super().__init__(
             title="Captcha spotted",
-            label_text="Is the CAPTCHA solved?",
             button1_text="Yes",
             button2_text="No",
         )
