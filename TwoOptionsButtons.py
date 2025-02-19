@@ -15,6 +15,7 @@ class TwoOptionsButtons(QWidget):
     def __init__(
         self,
         title="Generic Form",
+        label_text="Generic Label",
         button1_text="Button 1",
         button2_text="Button 2",
     ):
@@ -23,8 +24,8 @@ class TwoOptionsButtons(QWidget):
         self.setGeometry(100, 100, 300, 150)
         layout = QVBoxLayout()
 
-        self.text_input = QLineEdit(self)
-        layout.addWidget(self.text_input)
+        self.label = QLabel(label_text, self)
+        layout.addWidget(self.label)
 
         self.button1 = QPushButton(button1_text, self)
         self.button1.clicked.connect(self.on_button1_clicked)
