@@ -36,16 +36,16 @@ class CaptchaWaitWindow(TwoOptionsButtons):
         self.captcha_result_signal.emit(False)
         self.close()
 
-
-def wait_for_captcha():
-    window = CaptchaWaitWindow()
-    window.captcha_result_signal.connect(
-        lambda result: print(f"Captcha result: {result}")
-    )
-    window.show()
-    q_application.exec()
-    return window
+    @staticmethod
+    def run():
+        window = CaptchaWaitWindow()
+        window.captcha_result_signal.connect(
+            lambda result: print(f"Captcha result: {result}")
+        )
+        window.show()
+        q_application.exec()
+        return window
 
 
 if __name__ == "__main__":
-    wait_for_captcha()
+    CaptchaWaitWindow.run()

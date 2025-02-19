@@ -33,12 +33,15 @@ class TextProcessingWindow(TextGenerationFromText):
         print(f"Returning text: {text}")
         self.close()
 
+    @staticmethod
+    def run():
+        def sample_processing_function(text):
+            return text[::-1]  # Example: reversing text
+
+        window = TextProcessingWindow("Hello", "", sample_processing_function)
+        window.show()
+        q_application.exec()
+
 
 if __name__ == "__main__":
-
-    def sample_processing_function(text):
-        return text[::-1]  # Example: reversing text
-
-    window = TextProcessingWindow("Hello", "", sample_processing_function)
-    window.show()
-    q_application.exec()
+    TextProcessingWindow.run()
