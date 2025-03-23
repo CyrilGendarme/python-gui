@@ -46,9 +46,9 @@ class SingleTextValidation(QWidget):
 
         # Button layout
         button_layout = QHBoxLayout()
-        self.button1 = QPushButton(button_text, self)
-        self.button1.clicked.connect(self.on_button_clicked)
-        button_layout.addWidget(self.button1)
+        self.button = QPushButton(button_text, self)
+        self.button.clicked.connect(self.on_button_clicked)
+        button_layout.addWidget(self.button)
 
         layout.addLayout(button_layout)
 
