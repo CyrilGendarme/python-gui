@@ -1,8 +1,5 @@
 import os
 import sys
-from PyQt6.QtWidgets import (
-    QApplication,
-)
 from PyQt6.QtCore import pyqtSignal
 
 root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
