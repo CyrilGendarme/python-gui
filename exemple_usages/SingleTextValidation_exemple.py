@@ -25,8 +25,8 @@ class ValidateText(SingleTextValidation):
         self.close()
 
     @staticmethod
-    def run():
-        window = ValidateText("Hello world!")
+    def run(initial_text="", title="exemple title", label_text="Check if ok:"):
+        window = ValidateText(initial_text, title, label_text)
         window.show()
         q_application.exec()
         return window.returned_text
