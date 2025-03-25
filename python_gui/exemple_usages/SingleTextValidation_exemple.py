@@ -1,11 +1,5 @@
-import os
-import sys
-
-root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-sys.path.append(root_dir)
-
-from app_instance import q_application
-from SingleTextValidation import SingleTextValidation
+from python_gui.app_instance import q_application
+from python_gui.SingleTextValidation import SingleTextValidation
 
 
 class ValidateText(SingleTextValidation):

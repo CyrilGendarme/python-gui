@@ -3,7 +3,6 @@ from PyQt6.QtWidgets import (
     QVBoxLayout,
     QPushButton,
     QLabel,
-    QLineEdit,
 )
 from PyQt6.QtCore import pyqtSignal
 
