@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-gui"
+version = "1.0.0"
+authors = [{ name = "Cyril Gendarme", email = "cyrilgendarme@email.com" }]
+keywords = ["PyQt6", "gui", "Widget", "python"]
+dependencies = ["PyQt6"]
+
+[tool.setuptools.packages.find]
+where = ["."]
