@@ -1,5 +1,5 @@
-from python_gui.app_instance import q_application
-from python_gui.TextGenerationFromText import TextGenerationFromText
+from ..app_instance import q_application
+from ..TextGenerationFromText import TextGenerationFromText
 
 
 class TextProcessingWindow(TextGenerationFromText):

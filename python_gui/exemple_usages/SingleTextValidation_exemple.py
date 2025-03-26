@@ -1,5 +1,5 @@
-from python_gui.app_instance import q_application
-from python_gui.SingleTextValidation import SingleTextValidation
+from ..app_instance import q_application
+from ..SingleTextValidation import SingleTextValidation
 
 
 class ValidateText(SingleTextValidation):

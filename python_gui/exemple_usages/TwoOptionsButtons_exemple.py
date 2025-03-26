@@ -1,7 +1,7 @@
 from PyQt6.QtCore import pyqtSignal
 
-from python_gui.app_instance import q_application
-from python_gui.TwoOptionsButtons import TwoOptionsButtons
+from ..app_instance import q_application
+from ..TwoOptionsButtons import TwoOptionsButtons
 
 # from TwoOptionsButtons import TwoOptionsButtons
 
